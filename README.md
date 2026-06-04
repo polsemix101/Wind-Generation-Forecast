@@ -7,3 +7,4 @@ windmillEnsemble*.ipynb prodcue ensemble results.
 WindmillHyperparameter.ipynb is for the model hyperparameter optimization.
 There is some plot files generating different plots.
 experiment*ipynb general calls other notebooks with different experiment settings.
+Good Luck
